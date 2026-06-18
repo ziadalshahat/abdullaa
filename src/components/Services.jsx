@@ -1,33 +1,33 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { MdWeb, MdApi, MdDesignServices, MdOutlineSpeed } from 'react-icons/md';
+import { MdApi, MdOutlineStorage, MdOutlineLayers, MdMenuBook } from 'react-icons/md';
 import '../styles/Services.css';
 
 const Services = () => {
   const services = [
     {
       id: 1,
-      title: 'Web Development',
-      description: 'Building responsive and performant websites.',
-      icon: <MdWeb />
-    },
-    {
-      id: 2,
-      title: 'Backend (Node.js APIs)',
-      description: 'Developing fast and secure Node.js APIs for modern web applications.',
+      title: 'RESTful API Development',
+      description: 'Building secure, high-performance, and scalable web APIs using ASP.NET Core, C#, and JWT authentication.',
       icon: <MdApi />
     },
     {
+      id: 2,
+      title: 'Database Schema & Query Tuning',
+      description: 'Designing optimized relational databases, writing stored procedures, and fine-tuning SQL queries for peak performance.',
+      icon: <MdOutlineStorage />
+    },
+    {
       id: 3,
-      title: 'UI/UX Design',
-      description: 'Designing user-friendly and aesthetically pleasing interfaces.',
-      icon: <MdDesignServices />
+      title: 'Software Architecture & SOLID',
+      description: 'Applying OOP, SOLID principles, Clean Architecture, and enterprise design patterns for highly maintainable codebases.',
+      icon: <MdOutlineLayers />
     },
     {
       id: 4,
-      title: 'Performance Optimization',
-      description: 'Improving application speed, responsiveness, and overall user experience.',
-      icon: <MdOutlineSpeed />
+      title: 'API Docs & Thorough Testing',
+      description: 'Creating comprehensive API documentation using Swagger & Scalar/OpenAPI, and testing endpoints extensively via Postman.',
+      icon: <MdMenuBook />
     }
   ];
 

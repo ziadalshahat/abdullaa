@@ -22,8 +22,6 @@ const Navbar = ({ theme, toggleTheme }) => {
         { name: 'Experience', href: '#experience' },
         { name: 'Services', href: '#services' },
         { name: 'Projects', href: '#projects' },
-        { name: 'Achievements', href: '#achievements' },
-        { name: 'Testimonials', href: '#testimonials' },
         { name: 'Contact', href: '#contact' },
     ];
 
@@ -31,7 +29,7 @@ const Navbar = ({ theme, toggleTheme }) => {
         <nav className={`navbar ${isScrolled ? 'scrolled glass' : ''}`}>
             <div className="container nav-container">
                 <a href="#home" className="logo">
-                    ZA<span>.</span>
+                    AS<span>.</span>
                 </a>
 
                 {/* Desktop Nav */}

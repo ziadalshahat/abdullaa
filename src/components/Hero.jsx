@@ -6,7 +6,7 @@ import '../styles/Hero.css';
 const Hero = () => {
     return (
         <section id="home" className="hero-section">
-            <div className="hero-background"></div>
+                        <div className="hero-overlay"></div>
 
             <div className="container hero-container">
                 <motion.div 
@@ -31,8 +31,8 @@ const Hero = () => {
                         transition={{ duration: 0.7, delay: 0.2 }}
                         className="hero-title"
                     >
-                        Hi, I'm <span className="highlight">Ziad Alshahat</span><br />
-                        Frontend React Developer.
+                        Hi, I'm <span className="highlight">Abdallah Sayed</span><br />
+                        Backend .NET Developer.
                     </motion.h1>
 
                     <motion.p 
@@ -41,7 +41,7 @@ const Hero = () => {
                         transition={{ duration: 0.7, delay: 0.4 }}
                         className="hero-tagline"
                     >
-                        Building modern web applications with clean UI and powerful functionality.
+                        Building secure, scalable, and high-performance backend systems with ASP.NET Core and Clean Architecture.
                     </motion.p>
 
                     <motion.div 
@@ -64,10 +64,10 @@ const Hero = () => {
                         transition={{ duration: 0.5, delay: 0.8 }}
                         className="hero-socials"
                     >
-                        <a href="https://github.com/ziadalshahat" target="_blank" rel="noopener noreferrer" className="social-icon">
+                        <a href="https://github.com/AbdallahSay" target="_blank" rel="noopener noreferrer" className="social-icon">
                             <FiGithub size={22} />
                         </a>
-                        <a href="www.linkedin.com/in/ziadalshahat-01395a380" target="_blank" rel="noopener noreferrer" className="social-icon">
+                        <a href="https://linkedin.com/in/abdallah-sayed-022976409" target="_blank" rel="noopener noreferrer" className="social-icon">
                             <FiLinkedin size={22} />
                         </a>
                     </motion.div>

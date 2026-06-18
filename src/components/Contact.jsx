@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FiMail, FiGithub, FiLinkedin, FiSend } from 'react-icons/fi';
+import { FiMail, FiGithub, FiLinkedin, FiSend, FiPhone } from 'react-icons/fi';
 import '../styles/Contact.css';
 
 const Contact = () => {
@@ -52,17 +52,21 @@ const Contact = () => {
                         </p>
 
                         <div className="contact-details">
-                            <a href="mailto:ziadalshahat9@gmail.com" className="contact-item">
+                            <a href="mailto:abdallahsay10@gmail.com" className="contact-item">
                                 <div className="contact-icon glass"><FiMail /></div>
-                                <span>CLICK HERE TO EMAIL ME</span>
+                                <span>abdallahsay10@gmail.com</span>
                             </a>
-                            <a href="https://github.com/ziadalshahat" target="_blank" rel="noopener noreferrer" className="contact-item">
+                            <a href="tel:01012707828" className="contact-item">
+                                <div className="contact-icon glass"><FiPhone /></div>
+                                <span>01012707828</span>
+                            </a>
+                            <a href="https://github.com/AbdallahSay" target="_blank" rel="noopener noreferrer" className="contact-item">
                                 <div className="contact-icon glass"><FiGithub /></div>
-                                <span>CLICK ME TO OPEN GITHUB</span>
+                                <span>github.com/AbdallahSay</span>
                             </a>
-                            <a href="https://www.linkedin.com/in/ziad-alshahat-01395a380" target="_blank" rel="noopener noreferrer" className="contact-item">
+                            <a href="https://linkedin.com/in/abdallah-sayed-022976409" target="_blank" rel="noopener noreferrer" className="contact-item">
                                 <div className="contact-icon glass"><FiLinkedin /></div>
-                                <span>CLILCK ME TO OPEN LINKEDIN</span>
+                                <span>LinkedIn Profile</span>
                             </a>
                         </div>
                     </div>

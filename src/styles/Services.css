@@ -1,3 +1,7 @@
+/* ═══════════════════════════════════════
+   SERVICES SECTION
+   ═══════════════════════════════════════ */
+
 .services-section {
   padding: 6rem 0;
   background-color: transparent;
@@ -10,36 +14,71 @@
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
   margin-top: 3rem;
 }
 
 .service-card {
-  padding: 2rem;
+  padding: 2.5rem 2rem;
   text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-accent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
 }
 
 .service-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-md);
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md), var(--shadow-glow);
   border-color: var(--border-hover);
 }
 
+.service-card:hover::before {
+  opacity: 1;
+}
+
 .service-icon {
-  font-size: 3rem;
-  color: var(--accent);
+  font-size: 2.5rem;
   margin-bottom: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: var(--gradient-accent-soft);
+  color: var(--accent);
+  transition: all 0.35s ease;
+}
+
+.service-card:hover .service-icon {
+  background: var(--gradient-accent);
+  color: #ffffff;
+  box-shadow: 0 8px 20px var(--accent-glow-strong);
+  transform: scale(1.05);
 }
 
 .service-card h3 {
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   margin-bottom: 1rem;
   color: var(--text-heading);
+  font-family: var(--font-heading);
 }
 
 .service-card p {
   color: var(--text-muted);
-  line-height: 1.6;
+  line-height: 1.7;
+  font-size: 0.95rem;
 }

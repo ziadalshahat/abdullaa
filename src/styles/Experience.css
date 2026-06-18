@@ -1,6 +1,11 @@
+/* ═══════════════════════════════════════
+   EXPERIENCE SECTION
+   ═══════════════════════════════════════ */
+
 .experience-section {
   padding: 6rem 0;
   background-color: var(--bg-secondary);
+  position: relative;
 }
 
 .experience-section .section-title {
@@ -9,42 +14,72 @@
 }
 
 .experience-card {
-  padding: 2rem;
+  padding: 2.5rem;
   margin-bottom: 1.5rem;
-  border-left: 4px solid var(--accent);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 3px solid transparent;
+  border-image: var(--gradient-accent) 1;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.experience-card::before {
+  content: '';
+  position: absolute;
+  top: 2rem;
+  left: -9px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--gradient-accent);
+  box-shadow: 0 0 12px var(--accent-glow-strong);
 }
 
 .experience-card:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-md);
+  transform: translateX(8px);
+  box-shadow: var(--shadow-md), var(--shadow-glow);
 }
 
 .experience-card h3 {
   font-size: 1.5rem;
   margin-bottom: 0.5rem;
   color: var(--text-heading);
+  font-family: var(--font-heading);
 }
 
 .experience-card .company {
   font-size: 1.1rem;
-  color: var(--accent);
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 600;
   margin-bottom: 0.5rem;
-  font-weight: 500;
 }
 
 .experience-card .duration {
   font-size: 0.9rem;
   color: var(--text-muted);
   margin-bottom: 1rem;
+  font-weight: 500;
 }
 
 .experience-card .responsibilities {
-  list-style: disc;
-  margin-left: 1.5rem;
+  list-style: none;
+  margin-left: 0;
   color: var(--text-muted);
 }
 
 .experience-card .responsibilities li {
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.6rem;
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.experience-card .responsibilities li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 600;
 }

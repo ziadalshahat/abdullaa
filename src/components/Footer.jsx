@@ -9,22 +9,19 @@ const Footer = () => {
         <footer className="footer-section">
             <div className="container footer-container">
                 <div className="footer-logo">
-                    ZA<span>.</span>
+                    AS<span>.</span>
                 </div>
 
                 <p className="footer-copyright">
-                    &copy; {currentYear} Ziad Alshahat. Built with React.
+                    &copy; {currentYear} Abdallah Sayed. Built with React.
                 </p>
 
                 <div className="footer-socials">
-                    <a href="https://github.com/ziadalshahat" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <a href="https://github.com/AbdallahSay" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                         <FiGithub size={20} />
                     </a>
-                    <a href="https://www.linkedin.com/in/ziad-alshahat-01395a380" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <a href="https://linkedin.com/in/abdallah-sayed-022976409" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                         <FiLinkedin size={20} />
-                    </a>
-                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
-                        <FiTwitter size={20} />
                     </a>
                 </div>
             </div>

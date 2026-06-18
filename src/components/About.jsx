@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import '../styles/About.css';
-import meImage from '../assets/me.jpeg';
+import meImage from '../assets/me.jfif';
 
 const About = () => {
     return (
@@ -26,26 +26,24 @@ const About = () => {
                         className="about-text-wrapper"
                     >
                         <p className="about-text">
-                            I am an IT student at Egyptian E-Learning University passionate about building modern web applications.
-                            My main focus is frontend development with React.
+                            I am a Backend .NET Developer with hands-on experience designing and deploying RESTful APIs and scalable web applications using ASP.NET Core, C#, and SQL Server.
                         </p>
                         <p className="about-text">
-                            I enjoy creating clean, responsive interfaces and continuously improving my skills to deliver
-                            high-quality user experiences that look great and work flawlessly.
+                            I specialize in building production-ready systems, such as ERP and Pharmacy Management systems, integrating secure JWT authentication, Clean Architecture, SOLID principles, and database query optimization to ensure high reliability and scalability.
                         </p>
 
                         <div className="stats-container">
                             <div className="stat-card glass">
-                                <h3 className="stat-number">3+</h3>
-                                <p className="stat-label">Years Learning</p>
+                                <h3 className="stat-number">ASP.NET</h3>
+                                <p className="stat-label">Core & C#</p>
                             </div>
                             <div className="stat-card glass">
-                                <h3 className="stat-number">10+</h3>
-                                <p className="stat-label">Projects Built</p>
+                                <h3 className="stat-number">Clean</h3>
+                                <p className="stat-label">Architecture</p>
                             </div>
                             <div className="stat-card glass">
-                                <h3 className="stat-number">100%</h3>
-                                <p className="stat-label">Dedication</p>
+                                <h3 className="stat-number">SQL</h3>
+                                <p className="stat-label">Optimization</p>
                             </div>
                         </div>
                     </motion.div>

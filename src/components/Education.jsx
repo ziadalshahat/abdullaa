@@ -22,8 +22,8 @@ const Education = () => {
           transition={{ duration: 0.8 }}
           className="glass education-card"
         >
-          <h3>EELU</h3>
-          <p className="degree">Bachelor of Science in Computer Science</p>
+          <h3>Egyptian E-Learning University (EELU)</h3>
+          <p className="degree">Bachelor of Information Technology</p>
           <p className="duration">2022 - 2026</p>
         </motion.div>
       </div>

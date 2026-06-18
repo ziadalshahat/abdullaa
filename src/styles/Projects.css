@@ -1,3 +1,7 @@
+/* ═══════════════════════════════════════
+   PROJECTS SECTION
+   ═══════════════════════════════════════ */
+
 .projects-section {
     padding: 6rem 0;
     position: relative;
@@ -16,17 +20,35 @@
     overflow: hidden;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     height: 100%;
+    position: relative;
+}
+
+.project-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient-accent);
+    z-index: 2;
+    opacity: 0;
+    transition: opacity 0.3s ease;
 }
 
 .project-card:hover {
     transform: translateY(-10px);
-    box-shadow: var(--shadow-lg);
+    box-shadow: var(--shadow-lg), 0 0 30px var(--accent-glow);
     border-color: var(--border-hover);
+}
+
+.project-card:hover::before {
+    opacity: 1;
 }
 
 .project-image-placeholder {
     height: 200px;
-    background: var(--bg-elevated);
+    background: var(--gradient-accent-soft);
     position: relative;
     display: flex;
     align-items: center;
@@ -37,9 +59,18 @@
 .project-watermark {
     font-size: 5rem;
     font-weight: 800;
-    color: var(--bg-card);
+    font-family: var(--font-heading);
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
     letter-spacing: -2px;
-    opacity: 0.3;
+    opacity: 0.2;
+    transition: opacity 0.3s ease;
+}
+
+.project-card:hover .project-watermark {
+    opacity: 0.35;
 }
 
 .project-overlay {
@@ -49,13 +80,13 @@
     width: 100%;
     height: 100%;
     background: var(--overlay-bg);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
     display: flex;
     align-items: center;
     justify-content: center;
     opacity: 0;
-    transition: opacity 0.3s ease;
+    transition: opacity 0.35s ease;
 }
 
 .project-card:hover .project-overlay {
@@ -66,7 +97,7 @@
     display: flex;
     gap: 1rem;
     transform: translateY(20px);
-    transition: transform 0.3s ease;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .project-card:hover .project-links {
@@ -77,21 +108,22 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 45px;
-    height: 45px;
+    width: 48px;
+    height: 48px;
     border-radius: 50%;
-    background: var(--accent);
+    background: var(--gradient-accent);
     color: #ffffff;
-    transition: all 0.2s ease;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 15px var(--accent-glow);
 }
 
 .project-link:hover {
-    transform: scale(1.1);
-    background: var(--accent-hover);
+    transform: scale(1.15);
+    box-shadow: 0 8px 25px var(--accent-glow-strong);
 }
 
 .project-content {
-    padding: 1.5rem;
+    padding: 1.75rem;
     flex: 1;
     display: flex;
     flex-direction: column;
@@ -102,13 +134,14 @@
     font-weight: 600;
     margin-bottom: 0.75rem;
     color: var(--text-heading);
+    font-family: var(--font-heading);
 }
 
 .project-description {
     font-size: 0.95rem;
     color: var(--text-muted);
     margin-bottom: 1.5rem;
-    line-height: 1.6;
+    line-height: 1.7;
     flex: 1;
 }
 
@@ -120,12 +153,19 @@
 
 .tech-tag {
     font-size: 0.75rem;
-    font-weight: 500;
-    padding: 0.25rem 0.75rem;
-    border-radius: 9999px;
+    font-weight: 600;
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-full);
     background: var(--tag-bg);
     color: var(--accent);
     border: 1px solid var(--border);
+    letter-spacing: 0.02em;
+    transition: all 0.25s ease;
+}
+
+.tech-tag:hover {
+    background: var(--gradient-accent-soft);
+    border-color: var(--border-hover);
 }
 
 @media (max-width: 768px) {

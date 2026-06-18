@@ -1,3 +1,7 @@
+/* ═══════════════════════════════════════
+   SKILLS SECTION
+   ═══════════════════════════════════════ */
+
 .skills-section {
     padding: 6rem 0;
     position: relative;
@@ -17,6 +21,7 @@
 .section-subtitle {
     color: var(--text-muted);
     font-size: 1.1rem;
+    line-height: 1.7;
 }
 
 .skills-container {
@@ -28,11 +33,13 @@
 }
 
 .category-title {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 600;
     margin-bottom: 1.5rem;
     color: var(--text-heading);
-    border-left: 3px solid var(--accent);
+    font-family: var(--font-heading);
+    border-left: 3px solid transparent;
+    border-image: var(--gradient-accent) 1;
     padding-left: 1rem;
 }
 
@@ -47,9 +54,9 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 1.5rem 1rem;
+    padding: 1.75rem 1rem;
     gap: 1rem;
-    transition: all 0.3s ease;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
     cursor: default;
     position: relative;
     overflow: hidden;
@@ -64,29 +71,31 @@
     height: 100%;
     background: radial-gradient(circle at center, var(--accent-glow) 0%, transparent 60%);
     opacity: 0;
-    transition: opacity 0.3s ease;
+    transition: opacity 0.35s ease;
     z-index: 0;
 }
 
 .skill-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-6px);
     border-color: var(--border-hover);
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--shadow-md), 0 0 25px var(--accent-glow);
 }
 
 .skill-card:hover::before {
-    opacity: 0.15;
+    opacity: 0.2;
 }
 
 .skill-icon {
     font-size: 2.5rem;
     position: relative;
     z-index: 1;
-    transition: transform 0.3s ease;
+    transition: all 0.35s ease;
+    filter: drop-shadow(0 0 0px transparent);
 }
 
 .skill-card:hover .skill-icon {
-    transform: scale(1.1);
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 10px var(--accent-glow));
 }
 
 .skill-name {
@@ -96,6 +105,7 @@
     position: relative;
     z-index: 1;
     text-align: center;
+    transition: color 0.3s ease;
 }
 
 .skill-card:hover .skill-name {

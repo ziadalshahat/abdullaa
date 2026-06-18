@@ -6,25 +6,18 @@ import '../styles/Projects.css';
 const Projects = () => {
     const projects = [
         {
-            title: 'MedScope',
-            description: 'Medical web platform with authentication and robust API integration for seamless healthcare experiences.',
-            tech: ['React', 'REST API', ".Net Core"],
-            github: 'https://github.com/ziadalshahat/medscopeV3.git',
-            demo: 'https://medscope-v3.vercel.app/'
+            title: 'Pharmacy Management System',
+            description: 'A comprehensive backend system for pharmacy inventory, sales, supplier, and customer management. Implements secure JWT authentication, SOLID design, and optimized SQL schemas.',
+            tech: ['ASP.NET Core', 'C#', 'SQL Server', 'EF Core', 'JWT', 'Clean Architecture', 'Scalar'],
+            github: 'https://github.com/AbdallahSay',
+            demo: 'https://pharmacy-sys.runasp.net/scalar/pharmacy'
         },
         {
-            title: 'Popcorn',
-            description: 'A movie streaming platform with a modern interface and seamless user experience.',
-            tech: ['React', 'REST API', "Node.js"],
-            github: 'https://github.com/ziadalshahat/POPCORN',
-            demo: 'https://popcorn-gamma-bice.vercel.app/'
-        },
-        {
-            title: 'Nimbus',
-            description: 'Weather application with a modern interface and seamless user experience.',
-            tech: ['React', 'REST API', "Node.js"],
-            github: 'https://github.com/ziadalshahat/NIMBUS',
-            demo: 'https://nimbus-nine-neon.vercel.app/'
+            title: 'Enterprise Resource Planning (ERP)',
+            description: 'A robust, scalable backend system designed to automate business operations, inventories, and secure roles, following Clean Architecture and design patterns.',
+            tech: ['ASP.NET Core', 'C#', 'SQL Server', 'EF Core', 'Repository Pattern', 'SOLID'],
+            github: 'https://github.com/AbdallahSay',
+            demo: ''
         }
     ];
 
@@ -48,7 +41,7 @@ const Projects = () => {
                         transition={{ duration: 0.6, delay: 0.2 }}
                         className="section-subtitle"
                     >
-                        Some of the impactful solutions I have built recently.
+                        Some of the impactful backend and full-stack solutions I have built recently.
                     </motion.p>
                 </div>
 
@@ -66,12 +59,16 @@ const Projects = () => {
                                 <span className="project-watermark">{project.title.substring(0, 2).toUpperCase()}</span>
                                 <div className="project-overlay">
                                     <div className="project-links">
-                                        <a href={project.github} className="project-link" aria-label="GitHub Repository">
-                                            <FiGithub size={20} />
-                                        </a>
-                                        <a href={project.demo} className="project-link" aria-label="Live Demo">
-                                            <FiExternalLink size={20} />
-                                        </a>
+                                        {project.github && (
+                                            <a href={project.github} className="project-link" aria-label="GitHub Repository" target="_blank" rel="noopener noreferrer">
+                                                <FiGithub size={20} />
+                                            </a>
+                                        )}
+                                        {project.demo && (
+                                            <a href={project.demo} className="project-link" aria-label="Live Demo" target="_blank" rel="noopener noreferrer">
+                                                <FiExternalLink size={20} />
+                                            </a>
+                                        )}
                                     </div>
                                 </div>
                             </div>
